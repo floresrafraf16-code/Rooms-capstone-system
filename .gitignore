@@ -1,0 +1,32 @@
+# --- NUXT / VUE OUTPUTS ---
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# --- STRAPI BACKEND ---
+.cache/
+build/
+public/uploads/
+.tmp/
+
+# --- NODE DEPENDENCIES ---
+node_modules/
+
+# --- LOGS & MISC ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.fleet
+.idea
+.vscode/
+
+# --- SENSITIVE FILES (DO NOT UPLOAD) ---
+.env
+.env.*
+!.env.example
